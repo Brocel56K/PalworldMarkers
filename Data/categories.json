@@ -1,0 +1,8 @@
+{
+  "categories": [
+    {
+      "id": "collectible",
+      "label": { "en": "Collectibles", "fr": "Objets à collecter" }
+    }
+  ]
+}
